@@ -1,13 +1,13 @@
-# Лабораторна робота №6
+# Lab Work #6
 
-## Завдання
-- ⏱️ Зворотній відлік (Варіант 5)
-- ⚔️ RPG Битва (★ Завдання 5)
+## Tasks
+- ⏱️ Countdown (Variant 5)
+- ⚔️ RPG Battle (★ Task 5)
 
-## Технології
-- JavaScript ES6+ (Модулі)
+## Technologies
+- JavaScript ES6+ (Modules)
 - Node.js (Runtime Environment)
 
-## Запуск
+## Launch
 ```bash
 npm start
