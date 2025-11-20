@@ -8,6 +8,12 @@
 - JavaScript ES6+ (Modules)
 - Node.js (Runtime Environment)
 
-## Launch
+## Installation and Launch
+
 ```bash
+# Clone repository
+git clone https://github.com/sanistezd/lab6-javascript.git
+cd lab6-javascript
+
+# Start program
 npm start
